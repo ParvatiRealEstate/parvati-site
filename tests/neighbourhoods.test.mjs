@@ -13,11 +13,13 @@ const PAGE = 'neighbourhoods.html'
 const HOODS = ['Financial District', 'Tribeca', 'Upper West Side', 'Upper East Side']
 
 // Every header, in document order, as [text, href]. The phone number is locked
-// here on purpose: the header must stay exactly as it was, plus Neighbourhoods.
+// here on purpose: the header must stay exactly as it was, plus Neighbourhoods
+// and News (PS-10).
 const HEADER = [
   ['Buy', 'buy.html'],
   ['Sell', 'sell.html'],
   ['Neighbourhoods', 'neighbourhoods.html'],
+  ['News', 'news.html'],
   ['PARVATI REAL ESTATE MANHATTAN', 'index.html'],
   ['About', 'about.html'],
   ['Contact', 'contact.html'],
