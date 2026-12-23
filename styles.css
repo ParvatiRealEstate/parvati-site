@@ -40,3 +40,4 @@ body { margin: 0; background: #0E0F11; }
   .pv-navside, .pv-navside--end { justify-content: center; }
   .pv-headline { font-size: 58px !important; }
 }
+@media (max-width: 420px) { .pv-navside { gap: 16px; } .pv-navside a { letter-spacing: 0.1em; } }
